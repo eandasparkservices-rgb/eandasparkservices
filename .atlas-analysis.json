@@ -1,0 +1,70 @@
+{
+  "projectType": "saas",
+  "projectName": "Elective",
+  "projectDescription": "A student-run studio offering academic tutoring, music lessons, sports coaching, and media & design services — plus custom project requests.",
+  "theme": "almond",
+  "primaryColor": "#ef7025",
+  "lightColor": "#eec9bc",
+  "darkColor": "#4fa1ab",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guide",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "how-it-works",
+              "enrollment"
+            ]
+          },
+          {
+            "group": "Catalog",
+            "pages": [
+              "catalog/core-courses",
+              "catalog/music",
+              "catalog/chess-and-sports",
+              "catalog/media-and-design"
+            ]
+          },
+          {
+            "group": "Custom Requests",
+            "pages": [
+              "independent-study/overview",
+              "independent-study/submit-a-petition"
+            ]
+          },
+          {
+            "group": "Sessions",
+            "pages": [
+              "sessions/scheduling",
+              "sessions/formats",
+              "sessions/pricing",
+              "sessions/faq"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Academic tutoring for K–8 and early high school (11 subjects)",
+    "Music lessons on 18 instruments plus voice, music theory, and production",
+    "Chess coaching (fundamentals and tournament prep) and sports coaching",
+    "Media & design services: photography, video editing, website creation, content creation",
+    "Independent Study / custom project petitions",
+    "1:1 and small-group session formats, in-person or video call",
+    "No contracts — single sessions or standing weekly slots",
+    "Tutor matching within a couple of days of enrollment"
+  ],
+  "publicApiSurface": [
+    "Enrollment via email: hello@electivestudio.com",
+    "Independent Study petition form (name, contact, request description, timeline, budget)",
+    "Course catalog: K8-MATH, K8-READ, K8-SCI, K8-SS, K8-STUDY",
+    "Course catalog: HS-ALG, HS-GEO, HS-BIO, HS-ENG, HS-WLANG, HS-HIST",
+    "Course catalog: MUS-VOICE, MUS-THRY, MUS-PROD + 18 instruments",
+    "Course catalog: STRAT-101, STRAT-201, ATH-COACH, ATH-FIT",
+    "Course catalog: MEDIA-PHOTO, MEDIA-VIDEO, MEDIA-WEB, MEDIA-CONTENT"
+  ]
+}
