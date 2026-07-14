@@ -1,6 +1,6 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "name": "Elective",
+  "name": "E&A Spark",
   "theme": "almond",
   "colors": {
     "primary": "#ef7025",
@@ -12,7 +12,7 @@
     "primary": {
       "type": "button",
       "label": "Book a Session",
-      "href": "mailto:hello@electivestudio.com"
+      "href": "mailto:eandasparkservices@gmail.com"
     }
   },
   "navigation": {
